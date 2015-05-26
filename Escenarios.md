@@ -26,10 +26,17 @@
 ***
 
 **Descripción:** Yo, como arquitecto de software, quiero que el sistema esté en las plataformas iOS y Android
+
 **Afecta:** Delivery, Extensibilidad,   Portabilidad
+
 **Origen del Estimulo:** Arquitecto de software
+
 **Estimulo:** Usar ambiente híbrido
+
 **Entorno:** Desarrollo de la aplicación
+
 **Artefacto:** Sistema en general
+
 **Respuesta:** Facilidad de desarrollo
+
 **Medida de la Respuesta:** Reduce el tiempo de desarrollo en un 30%
