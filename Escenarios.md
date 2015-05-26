@@ -91,3 +91,28 @@
 
 **Medida de la Respuesta:** En menos de 3 segundos
 
+
+***
+***
+
+
+### Escenario #0006 
+
+***
+
+**Descripción:** Yo, como administrador del sistema, quiero que mi aplicación tenga actualizaciones regulares, para mantener el sistema actualizado y con pocos errores. Las actualizaciones, en condiciones normales, serán cada 15 días
+
+**Afecta:** Mantenibilidad, Seguridad, Usabilidad
+
+**Origen del Estímulo:** Administrador del sistema
+
+**Estímulo:** Actualizaciones
+
+**Entorno:** Condiciones normales
+
+**Artefacto:** El sistema en general
+
+**Respuesta:** Actualizaciones
+
+**Medida de la Respuesta:** Cada 15 días
+
