@@ -65,3 +65,29 @@
 **Respuesta:** Entorno facil de manejar
 
 **Medida de la Respuesta:** Aprendizaje en menos de 30 minutos
+
+
+***
+***
+
+
+### Escenario #0005
+
+***
+
+**Descripción:** Yo como usuario quiero hacer login en la aplicación, para poder acceder en el sistema con mi usuario y usar algunos de los servicios que ofrece la aplicación, en condiciones normales debe acceder en menos de 3 segundos
+
+**Afecta:** Seguridad, Confiabilidad, Usabilidad, Escalabilidad, desempeño
+
+**Origen del Estimulo:** Usuario
+
+**Estimulo:** Log in
+
+**Entorno:** Condiciones normales
+
+**Artefacto:** Base de datos de usuarios
+
+**Respuesta:** Acceder al sistema
+
+**Medida de la Respuesta:** En menos de 3 segundos
+
