@@ -40,3 +40,28 @@
 **Respuesta:** Facilidad de desarrollo
 
 **Medida de la Respuesta:** Reduce el tiempo de desarrollo en un 30%
+
+
+***
+***
+
+
+### Escenario #0003 
+
+***
+
+**Descripción:** Yo, como usuario final de la aplicación, quiero entender y manejar fácilmente la aplicación en menos de media hora.
+
+**Afecta:** Usabilidad
+
+**Origen del Estimulo:** Usuario final
+
+**Estimulo:** Manejo de app
+
+**Entorno:** Circunstancias normales
+
+**Artefacto:** Capa de presentación
+
+**Respuesta:** Entorno facil de manejar
+
+**Medida de la Respuesta:** Aprendizaje en menos de 30 minutos
