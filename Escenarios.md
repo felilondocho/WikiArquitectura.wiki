@@ -25,7 +25,7 @@
 ### Escenario #0002 
 ***
 
-**Descripción:** Yo, como arquitecto de software, quiero que el sistema esté en las plataformas iOS y Android
+**Descripción:** Yo, como arquitecto de software, quiero que el sistema esté en las plataformas iOS y Android simultáneamente para no desarrollar independientemente en ambas y reducir un 30% de trabajo
 
 **Afecta:** Delivery, Extensibilidad,   Portabilidad
 
