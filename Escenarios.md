@@ -41,10 +41,8 @@
 
 **Medida de la Respuesta:** Reduce el tiempo de desarrollo en un 30%
 
-
 ***
 ***
-
 
 ### Escenario #0003 
 
@@ -91,12 +89,10 @@
 
 **Medida de la Respuesta:** En menos de 3 segundos
 
-
 ***
 ***
 
-
-### Escenario #0006 
+### Escenario #0005
 
 ***
 
