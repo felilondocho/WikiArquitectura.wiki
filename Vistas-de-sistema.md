@@ -22,7 +22,7 @@ En esta vista se puede ver los componentes a grandes rasgos del sistema y con qu
 
 ## Vista de interaccion
 
-![](http://i.imgur.com/Wp5e5u6.png)
+![](http://i.imgur.com/3JGgDI5.png)
 
 En esta vista podemos ver como interactuan varios componentes del sistema cuando se hace una operacion simple como ingresar al sistema y publicar una receta. Empieza sobre la interaccion que hace el usuario en su dispositivo (ya sea movil o web). 
 
