@@ -1,3 +1,5 @@
+## Contexto general del sistema
+
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xfa1/v/t34.0-12/11356290_10205675760687384_568505244_n.jpg?oh=cea8c2a9c831a7372015946aa99432c4&oe=557076F2&__gda__=1433462266_00dc33cf8f1daad302870c40f327387c)
 
 En este diagrama, se puede entender el contexto del sistema. En el diagrama se pueden ver los diferentes actores que tiene el sistema y algunas de las interacciones que hay entre ellos:
@@ -7,3 +9,13 @@ En este diagrama, se puede entender el contexto del sistema. En el diagrama se p
 * **Redes sociales:** Son redes sociales como Facebook, Google+ y Twitter que son usadas como una opcion que tienen los usuarios para registrarse a nuestro sistema.
 * **Supermercados:** Es el conjunto de supermercados que ofrecen sus productos por medio de nuestro sistema, ofreciendo productos puntuales para algunas recetas.
 * **Sistema:** El sistema es el conjunto de operaciones que hacemos en nuestros servidores para poder ofrecer un servicio satisfactorio para los usuarios y para los supermercados
+
+## Patrones de arquitectura
+
+### Arquitectura por capas
+
+![imagen tomada de http://www.guidanceshare.com/](http://www.guidanceshare.com/images/9/96/Layers.PNG)
+
+Para lograr separar la logica de negocio con los datos recogidos y la presentacion de nuestro sistema, y ademas para lograr un bajo acoplamiento y una alta cohesion, escogimos la arquitectura por capas. La arquitectura por capas nos permite desarrollar la aplicacion en niveles diferente (datos, logica de negocio y presentacion), lo que nos facilita la capacidad de pruebas y la mantenibilidad del sistema, ya que si hay cambios puntuales o se requieren pruebas, solo hay que cambiar el nivel especifico que afecta el cambio.
+
+### Patrones de diseño
