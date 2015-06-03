@@ -27,3 +27,6 @@ En esta vista se puede ver los componentes a grandes rasgos del sistema y con qu
 En esta vista podemos ver como interactuan varios componentes del sistema cuando se hace una operacion simple como ingresar al sistema y publicar una receta. Empieza sobre la interaccion que hace el usuario en su dispositivo (ya sea movil o web). 
 
 Esta interaccion hecha por el usuario que busca ingresar al sistema, hace que el interfaz grafica (GUI) mande una señal a la fachada de la capa de negocios diciendo que el usuario se quiere autentificar, esta fachada activa los metodos que usan los componentes necesarios para la accion que se quiere realizar, en este caso activa el metodo autenticacion en el modulo de autenticacion; el cual toma, en este caso, los datos suministrados por el usuario y los compara con los datos que hay en la base de datos de usuarios. Si los datos son incorrectos se le notifica al usuario. Si los datos suministrados por el usuario concuerdan con los datos que hay en la base de datos, el usuario puede publicar la receta.
+
+## Vista fisica
+
