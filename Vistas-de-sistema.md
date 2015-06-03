@@ -30,3 +30,8 @@ Esta interaccion hecha por el usuario que busca ingresar al sistema, hace que el
 
 ## Vista fisica
 
+![](http://i.imgur.com/4OpY5d2.png)
+
+En la vista fisica se puede observar como interactuan fisicamente los componentes de nuestro sistema. Los usuarios se dividen en 3 tipos, el usuario web, que usa un browser y entra a una pagina HTTP5; el usuario movil con dispositivo android, que usa la aplicacion .apk para conectarse con nuestro servicio y el usuario movil con dispositivo iOS, que usa el .ipa para conectarse con nuestro sistema.
+
+En el back-end, tenemos varios servidores replicados para la logica de negocio y su fachada. El usuario se conecta a estos servidores por medio de REST, si es usuario movil, o por medio de un request de HTTP, si es usuario web.  Tambien hay varios servidores dedicados a la capa de datos, los cuales corren mySQL y tienen las tablas y los data access objects, que son llamados por la capa de negocios para ejecutar operaciones de la logica de negocios.
