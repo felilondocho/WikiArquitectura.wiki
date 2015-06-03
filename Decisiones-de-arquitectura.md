@@ -11,11 +11,11 @@ Las siguientes son algunas de las decisiones de arquitectura tomadas teniendo en
 * Al tener varios servidores replicados (mencionado anteriormente), al fallar uno de los servidores; hay todavia varios servidores disponibles para los usuarios
 
 ### Capacidad de pruebas
-* Nuestro sistema esta basado en arquitectura por capas. Gracias a las distinciones entre las capas de negocio, presentacion y datos, las pruebas que necesita el sistema se simplifican
+* Nuestro sistema esta basado en arquitectura por capas. Gracias a las distinciones entre las capas de negocio, presentacion y datos, las pruebas que necesita el sistema se simplifican; ya que las pruebas pueden ser especificas para cada capa y para funcionalidades especificas, lo que facilita la codificacion de alguas de estas pruebas.
 
 ### Usabilidad
-* Vamos a utilizar el framework ionic para la version movil del sistema y bootstrap para la version web del sistema.
+* Vamos a utilizar el framework ionic para la version movil del sistema y bootstrap para la version web del sistema, esto facilita el desarrollo de una interfaz de usuario que se vea bien y sea facil de usar. Esto nos ayuda a disminuir el tiempo que necesita el usuario para aprender a usar la aplicacion y mejorar su nivel de satisfaccion.
 
 ### Mantenibilidad
-* Al usar la arquitectura por capas, es mas facil hacer cambios a alguna capa del sistema sin afectar las otras.
+* Al desarrollar la aplicacion usando como patron principal la arquitectura por capas, si se requiere hacer un cambio en alguna funcionalidad especifica, solo hay que hacer el cambio a la o las capas que son afectadas por esta funcionalidad. Gracias a esto, cuando hay cambios en una capa, no necesariamente hay cambios en los demas, por esto es mas facil hacer correcciones de bugs o actualizaciones al sistema usando la arquitectura por capas.
 
