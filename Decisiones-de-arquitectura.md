@@ -8,7 +8,7 @@ Las siguientes son algunas de las decisiones de arquitectura tomadas teniendo en
 * Tendremos varios servidores replicados. La carga de estos servidores es distribuida por un balanceador de carga que utiliza round robin para distribuir la carga entre los diferentes servidores, lo que nos permite tener una cantidad mucho mayor de usuarios concurrentes que la que tendriamos si tuvieramos solo un servidor
 
 ### Disponibilidad
-* Al tener varios servidores replicados (mencionado anteriormente), al fallar uno de los servidores; hay todavia varios servidores disponibles para los usuarios
+* Al tener varios servidores replicados (mencionado anteriormente), al o estar disponible uno de los servidores (por ejemplo por fallos o mantenimientos), hay todavia varios servidores disponibles para los usuarios, lo que permite que el tiempo que esta disponible nuestra aplicacion sea mucho mayor. 
 
 ### Capacidad de pruebas
 * Nuestro sistema esta basado en arquitectura por capas. Gracias a las distinciones entre las capas de negocio, presentacion y datos, las pruebas que necesita el sistema se simplifican; ya que las pruebas pueden ser especificas para cada capa y para funcionalidades especificas, lo que facilita la codificacion de alguas de estas pruebas.
