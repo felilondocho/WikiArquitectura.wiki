@@ -18,4 +18,6 @@ En este diagrama, se puede entender el contexto del sistema. En el diagrama se p
 
 Para lograr separar la logica de negocio con los datos recogidos y la presentacion de nuestro sistema, y ademas para lograr un bajo acoplamiento y una alta cohesion, escogimos la arquitectura por capas. La arquitectura por capas nos permite desarrollar la aplicacion en niveles diferente (datos, logica de negocio y presentacion), lo que nos facilita la capacidad de pruebas y la mantenibilidad del sistema, ya que si hay cambios puntuales o se requieren pruebas, solo hay que cambiar el nivel especifico que afecta el cambio.
 
-### Patrones de diseño
+## Patrones de diseño
+
+En nuestro sistema vamos a usar algunos patrones de diseño, los cuales nos facilitan algunos aspectos del desarrollo del sistema. Un ejemplo de estos patrones que vamos a utilizar es el patron facade o fachada que, en nuestro caso, provee una interfaz simple para que nuestra capa de presentacion se conecte facilmente con todos los componentes de la capa de negocios y, asi, facilitar la interaccion de la capa de negocios con la capa de presentacion.
