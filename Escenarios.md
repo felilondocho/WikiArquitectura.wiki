@@ -112,3 +112,12 @@
 
 **Medida de la Respuesta:** Cada 15 días
 
+### Funcionalidades significativas
+
+En nuestro sistema hay dos funcionalidades que son significativas arquitectonicamente es decir, parte de nuestra arquitectura gira en torno a estas dos funcionalidades. Las dos funcionalidades arquitectonicamente significativas son:
+
+* **Publicar receta:** Esta es una funcionalidad significativa porque es el nucleo de nuestro negocio. Ademas de publicar la receta, el usuario tiene la opcion de ofrecer publicidad o no, y la publicidad que se ofrece sera de productos que tiene la receta, por esto la arquitectura de nuestro sistema esta construida en torno a esta funcionalidad.
+
+* **Ofrecer publicidad:** Esta funcionalidad le permite a los supermercados interesados ofrecer sus productos en algunas recetas seleccionadas o patrocinar a algunos usuarios que ellos seleccionen.
+
+Al juntar las funcionalidades de ofrecer publicidad y de publicar recetas, se tomarion decisiones para hacer mejor nuestro sistema como, por ejemplo, sin la funcionalidad de ofrecer publicidad las operaciones que haria el usuario serian solo busquedas en la base de datos, por lo que la capa de negocios seria inutil; al tener en cuenta la funcionalidad ofrecer publicidad observamos que podiamos separar nuestro sistema en 3 capas significativas (presentacion, negocio y datos) y no 2 capas como se tenia pensado antes.
