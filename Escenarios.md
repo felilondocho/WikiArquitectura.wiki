@@ -60,7 +60,7 @@
 
 **Artefacto:** Capa de presentación
 
-**Respuesta:** Entorno facil de manejar
+**Respuesta:** Entorno fácil de manejar
 
 **Medida de la Respuesta:** Aprendizaje en menos de 30 minutos
 
@@ -114,10 +114,10 @@
 
 ### Funcionalidades significativas
 
-En nuestro sistema hay dos funcionalidades que son significativas arquitectonicamente es decir, parte de nuestra arquitectura gira en torno a estas dos funcionalidades. Las dos funcionalidades arquitectonicamente significativas son:
+En nuestro sistema hay dos funcionalidades que son significativas arquitectónicamente es decir, parte de nuestra arquitectura gira en torno a estas dos funcionalidades. Las dos funcionalidades arquitectónicamente significativas son:
 
-* **Publicar receta:** Esta es una funcionalidad significativa porque es el nucleo de nuestro negocio. Ademas de publicar la receta, el usuario tiene la opcion de ofrecer publicidad o no, y la publicidad que se ofrece sera de productos que tiene la receta, por esto la arquitectura de nuestro sistema esta construida en torno a esta funcionalidad.
+* **Publicar receta:** Esta es una funcionalidad significativa porque es el núcleo de nuestro negocio. Además de publicar la receta, el usuario tiene la opción de ofrecer publicidad o no, y la publicidad que se ofrece será de productos que tiene la receta, por esto la arquitectura de nuestro sistema está construida en torno a esta funcionalidad.
 
 * **Ofrecer publicidad:** Esta funcionalidad le permite a los supermercados interesados ofrecer sus productos en algunas recetas seleccionadas o patrocinar a algunos usuarios que ellos seleccionen.
 
-Al juntar las funcionalidades de ofrecer publicidad y de publicar recetas, se tomarion decisiones para hacer mejor nuestro sistema como, por ejemplo, sin la funcionalidad de ofrecer publicidad las operaciones que haria el usuario serian solo busquedas en la base de datos, por lo que la capa de negocios seria inutil; al tener en cuenta la funcionalidad ofrecer publicidad observamos que podiamos separar nuestro sistema en 3 capas significativas (presentacion, negocio y datos) y no 2 capas como se tenia pensado antes.
+Al juntar las funcionalidades de ofrecer publicidad y de publicar recetas, se tomaron decisiones para hacer mejor nuestro sistema como, por ejemplo, sin la funcionalidad de ofrecer publicidad las operaciones que haría el usuario serian solo búsquedas en la base de datos, por lo que la capa de negocios seria inútil; al tener en cuenta la funcionalidad ofrecer publicidad observamos que podíamos separar nuestro sistema en 3 capas significativas (presentación, negocio y datos) y no 2 capas como se tenía pensado antes.
